@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1 {
+            text-align: center;
+            color: #ad1919;
+        }
+        h2 {
+            color: #4019ad;
+        }
+
+    </style>
+</head>
+<body>
+<fieldset>
+    <legend><h1>Consulation Form </h1></legend>
+    <form>         
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="first" placeholder="First Name">
+        <input type="text" id="name" name="last" placeholder="Last Name">
+        <br>
+        <br>
+        <label for="phonenumber">Phone number </label>
+        <br>
+        <input type="number" id="phonenumber" name="phonenumber" placeholder="Phone number">
+        <label for="email">Email Id </label>
+        <input type="email" id="email" name="email" placeholder="Email Id"><br><br>
+
+        <label for="Companyname">Organisation or company </label><br>
+        <input type="text" id="Companyname" name="Companyname" placeholder="Organisation or company">
+
+        <label for="consulatant">Consultant interest </label>
+        <select id="consulatant" name="consulatant">
+            <option value="consultant1">Consultant 1</option>
+            <option value="consultant2">Consultant 2</option>
+            <option value="consultant3">Consultant 3</option>
+            <option value="consultant4">Consultant 4</option>
+        </select>
+        <br><br>
+        <label for="message">Additional Information </label><br>
+        <textarea id="message" name="message" rows="4" cols="50" placeholder="Please provide any additional information here..."></textarea>
+        <br><br>
+
+        <h2>Desired Date And Time </h2>
+    <label for="date">From Date </label><br>
+        <input type="date" id="date" name="date"> 
+
+        <label for="time">From Time </label>
+        <input type="time" id="time" name="time">
+        <br><br> 
+        <label for="date">To Date </label><br>
+        <input type="date" id="date" name="date">
+        <label for="time">To Time </label>
+        <input type="time" id="time" name="time">
+        <br><br>
+
+        <input type="button" value="Book Another Consultant">
+        <input type="submit" value="Submit"onclick="alert('Form submitted successfully!')">
+
+    </form>
+</fieldset>
+<footer>
+    <p>© 2023 Your Company</p>
+    <p>Contact us at :1800-345-123</p>
+</footer>
+
+</body>
+</html>

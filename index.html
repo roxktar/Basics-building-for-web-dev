@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GRID AREAS </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+        }
+        .container{
+        height: 100%;
+        width: 100%;
+        display: grid;
+        background-color: aqua;
+         
+           grid-template-areas: 
+                "header"
+                "sidebar"
+                "content1"
+                "content2"
+                "content3"
+                "footer";
+         /* grid-template-columns:repeat(auto-fit, minmax(200px, 300px)); */
+        }
+        @media (min-width: 600px) {
+            .container{
+                 grid-template-areas: 
+                "header header header"
+                "sidebar content1 content1"
+                "sidebar content2 content3"
+                "footer footer footer";
+                
+            }
+        }
+        .items{
+        
+            background-color:white;
+            padding: 1rem;
+            font-size: 1.5rem;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+
+        }
+         #header{
+            height: 100px;
+            grid-area: header;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+         #sidebar{
+            grid-area: sidebar;
+        } 
+        #content1{
+            grid-area: content1;
+        }
+        #content2{
+            grid-area: content2;
+        }
+        #content3{
+            grid-area: content3;
+        }
+        #footer{
+            grid-area: footer;
+        } 
+        #header img{
+            margin-top: 6pX;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            container: cover;
+
+        }
+        .nav ul{
+            display: flex;
+            list-style: none;
+            gap: 1rem;
+        }
+        .nav ul li{
+            cursor: pointer;
+            
+        }
+        .nav ul li a{
+            text-decoration: none;
+            color: black;
+        }
+
+    </style> 
+</head>
+<body>
+     <div class="container">
+        <div class="items" id="header">
+            <div class="image">
+            <img src="book.png" alt="">
+            </div>
+            <div class="nav">
+                <ul>
+                    <li><a href="#"> Home</a></li>
+                    <li>About</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+        </div>
+        <div class="items" id="sidebar">sidebar
+
+        </div>
+        <div class="items" id="content1">content1</div>
+        <div class="items" id="content2">content2</div>
+        <div class="items" id="content3">content3</div>
+        <div class="items" id="footer">footer</div>
+     </div>
+</body>
+</html>
